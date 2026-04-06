@@ -2,8 +2,11 @@ package sn.isi.l3gl.api;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.context.annotation.Import;
+import sn.isi.l3gl.core.config.ProductCoreConfig;
 
 @SpringBootApplication
+@Import(ProductCoreConfig.class)
 public class ProductApiApplication {
 
 	public static void main(String[] args) {
